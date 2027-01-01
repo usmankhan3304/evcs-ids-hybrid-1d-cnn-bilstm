@@ -25,7 +25,7 @@ After downloading, place the CSV file in the `data/` directory:
 
 ```text
 data/
-└── EVSE-B-HPC-Kernel-Events-pre_processed.csv
+└── EVSE-B-HPC-Kernel-Events_combined.csv
 ```
 
 The scripts accept a custom dataset path through the `--data` command-line argument.
