@@ -16,7 +16,7 @@ The repository is intended to support reproducibility of the experiments describ
 The experiments use the pre-processed host-level HPC and kernel-event CSV file:
 
 ```text
-EVSE-B-HPC-Kernel-Events-pre_processed.csv
+EVSE-B-HPC-Kernel-Events-combined.csv
 ```
 
 The dataset is not redistributed in this repository. Users must obtain it from the official dataset source and comply with the dataset provider's terms and conditions.
