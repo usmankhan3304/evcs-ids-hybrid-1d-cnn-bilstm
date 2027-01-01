@@ -1,5 +1,4 @@
-# Leakage-Aware Evaluation of Hybrid Deep Learning for EV Charging Station Cybersecurity
-
+# A Leakage-Aware Evaluation of Hybrid Deep Learning Under Temporal and Session-Based Data Partitioning
 ## Project description
 
 This repository contains the code for a leakage-aware evaluation of a hybrid one-dimensional convolutional neural network and bidirectional long short-term memory (1D-CNN-BiLSTM) model for intrusion detection in electric vehicle charging station (EVCS) environments.
