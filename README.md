@@ -271,6 +271,19 @@ Examples include:
 - Keep the dataset file unchanged when comparing results. Record its source, version, and checksum in any reproduction report.
 - Do not interpret the high scores from overlapping random evaluation as evidence of deployment-level generalisation without considering the stricter evaluation protocols and their test-set sizes.
 
+
+## Google Colab Notebook
+
+The complete experimental pipeline can also be executed
+using Google Colab.
+
+Open the Google Colab Notebook : https://colab.research.google.com/drive/1jSY-Cv31H1RijRGzy1E-6mEDVyQDzvN_]
+
+The notebook provides instructions for environment setup,
+dataset loading, and execution of the experimental scripts.
+
+
+
 ## Citation
 
 If you use this code or reproduce the experiments, please cite the associated research manuscript:
