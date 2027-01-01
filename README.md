@@ -13,7 +13,7 @@ The repository is intended to support reproducibility of the experiments describ
 **Source:** Canadian Institute for Cybersecurity (CIC), University of New Brunswick  
 **Dataset page:** <https://www.unb.ca/cic/datasets/evse-dataset-2024.html>
 
-The experiments use the pre-processed host-level HPC and kernel-event CSV file:
+The experiments use the host-level HPC and kernel-event CSV file:
 
 ```text
 EVSE-B-HPC-Kernel-Events-combined.csv
